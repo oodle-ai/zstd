@@ -1,3 +1,3 @@
-module github.com/DataDog/zstd
+module github.com/oodle-ai/zstd
 
 go 1.14
